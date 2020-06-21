@@ -2,7 +2,10 @@ Welcome to the vanigam wiki!
 
 ## What is Vanigam?
 
+**Vanigam** is a merchant-to-consumer delivery platform.
 Vanigam means Trade or Business in Indian local language Tamil. 
-This is a platform for local small vendors for selling their products.
+Right now this product is under construction.
+www.vanigam.net
+
 
 
