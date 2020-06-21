@@ -1,9 +1,17 @@
 ## User Administration
 
+### API: 
+
 **Resource URI:** 
 
-**METHOD**
+**HTTP Method:**
 
-**BODY**
+**Payload:**
 
 ## Product Catalog
+
+**Resource URI:** _
+
+**HTTP Method:**
+
+**Payload:**
